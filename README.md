@@ -43,3 +43,14 @@ Search 500,000+ Spanish government grants and subsidies directly from the offici
 ## Data source & legal
 
 All data is from [BDNS (Base de Datos Nacional de Subvenciones)](https://www.infosubvenciones.es/bdnstrans/), the official Spanish government grants database managed by the Ministry of Finance. Public domain data under [Law 37/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-19814) on reuse of public sector information. No authentication required.
+
+---
+## Install & Access
+**Smithery** — works with Claude, Cursor, Windsurf, and all MCP clients:
+```bash
+npx -y @smithery/cli install @fzth-ia-it/spain-grants-intelligence-mcp --client claude
+```
+[![Smithery](https://smithery.ai/badge/@fzth-ia-it/spain-grants-intelligence-mcp)](https://smithery.ai/server/@fzth-ia-it/spain-grants-intelligence-mcp)
+
+**MCPize** — hosted, managed access with Free / PRO / ULTRA tiers:  
+[mcpize.com](https://mcpize.com) → search `Spain Grants Intelligence MCP`
